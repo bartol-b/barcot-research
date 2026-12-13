@@ -1,0 +1,1 @@
+Computational astrophysics project investigating the internal structure, stability, and black hole accretion dynamics of quasistars as potential progenitors of supermassive black holes in the early universe.
